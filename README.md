@@ -31,7 +31,7 @@ def find_missing_number(arr, nth: 1); end
 ```
 .
 ├── missing_number.rb         # Implementation of `find_missing_number`
-└── missing_number_test.rb    # Minitest suite to verify correctness
+└── missing_number_test.rb    # Test Suite
 ```
 
 ---
@@ -71,10 +71,8 @@ puts find_missing_number([2, 3, 7], nth: 2) # => 4   (second missing number)
 Run the test suite:
 
 ```bash
-ruby missing_number_test.rb
+ruby ./missing_number_test.rb
 ```
-
-You should see green dots (`.`) for passing tests.
 
 ---
 
@@ -93,5 +91,3 @@ You should see green dots (`.`) for passing tests.
 
 This project is provided as-is for demonstration and testing purposes.
 
-```
-```
