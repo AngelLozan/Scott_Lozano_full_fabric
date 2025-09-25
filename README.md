@@ -1,4 +1,3 @@
-````markdown
 # FULL FABRIC TEST 🧪
 
 A compact Ruby project that defines and tests a function to find the **n-th missing number** in a sequence of positive integers.
