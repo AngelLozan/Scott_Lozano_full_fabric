@@ -5,7 +5,7 @@ A compact Ruby project that defines and tests a function to find the **n-th miss
 
 ---
 
-## 📜 Problem Statement
+## Problem Statement
 
 > Write a method that, given an unsorted array of unique integers, finds and returns the **n-th missing number** as if that array formed a continuous sequence starting from `1`, defaulting to the first missing number.
 
@@ -26,7 +26,7 @@ def find_missing_number(arr, nth: 1); end
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 .
@@ -36,7 +36,7 @@ def find_missing_number(arr, nth: 1); end
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -53,7 +53,7 @@ cd <your-repo-name>
 
 ---
 
-## 🧩 Usage
+## Usage
 
 Require the file and call the method:
 
@@ -66,9 +66,7 @@ puts find_missing_number([2, 3, 7], nth: 2) # => 4   (second missing number)
 
 ---
 
-## 🧪 Running Tests
-
-This project uses **Minitest**, which ships with Ruby.
+## Running Tests
 
 Run the test suite:
 
@@ -80,7 +78,7 @@ You should see green dots (`.`) for passing tests.
 
 ---
 
-## 💡 Example Scenarios
+## Example Scenarios
 
 | Input Array    | nth | Missing Number |
 | -------------- | --- | -------------- |
@@ -91,7 +89,7 @@ You should see green dots (`.`) for passing tests.
 
 ---
 
-## 📄 License
+## License
 
 This project is provided as-is for demonstration and testing purposes.
 
